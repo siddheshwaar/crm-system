@@ -1,0 +1,53 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background: #f6f7fb;
+  color: #20243a;
+}
+
+button, input {
+  font: inherit;
+}
+
+aside {
+  min-height: 100vh;
+}
+
+main {
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  aside {
+    width: 190px !important;
+  }
+
+  main {
+    padding: 20px !important;
+  }
+
+  main > div {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 600px) {
+  aside {
+    display: none;
+  }
+
+  main > div {
+    grid-template-columns: 1fr !important;
+  }
+
+  header {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}
